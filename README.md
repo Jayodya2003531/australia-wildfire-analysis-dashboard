@@ -60,7 +60,7 @@ Developed an interactive dashboard using Plotly and Dash.
 ## Project Files
 
 - `DV0101EN_labs_v4_Final Project_Practice_Assignment_Part1` – Data analysis and visualizations.
-
+-'Dash_wildfire.py' - Dashbord
 - `screenshots/` – Dashboard and visualization screenshots.
 
 ## Key Learning Outcomes
